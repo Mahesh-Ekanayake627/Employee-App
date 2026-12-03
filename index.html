@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee APP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+    <header class="top-navbar">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-people-fill fs-4"></i>
+                <span class="navbar-brand-text">Employee Management System</span>
+            </div>
+            <div class="d-flex align-items-center gap-2 small">
+                <i class="bi bi-calendar3"></i>
+                <span>Dec 3, 2026</span>
+            </div>
+        </div>
+    </header>
+    <div class="container mb-5">
+        <section class="hero-banner ms-2 me-2">
+            <div class="row align-items-center">
+                <div class="col-lg-5 text-center mb-4 mb-lg-0">
+                    <svg width="280" height="190" viewBox="0 0 320 220" fill="none" class="img-fluid">
+                        <!-- Background soft shapes -->
+                        <circle cx="150" cy="115" r="85" fill="#CFE2F7" />
+                        <!-- Clipboard -->
+                        <rect x="65" y="25" width="85" height="115" rx="8" fill="#FFFFFF" stroke="#6495ED"
+                            stroke-width="3" />
+                        <rect x="92" y="18" width="30" height="14" rx="4" fill="#1E4E8C" />
+                        <circle cx="107" cy="60" r="14" fill="#1976D2" />
+                        <path d="M87 88C87 79 96 74 107 74C118 74 127 79 127 88" fill="#1976D2" />
+                        <rect x="82" y="100" width="50" height="6" rx="3" fill="#CBD5E1" />
+                        <rect x="82" y="114" width="35" height="6" rx="3" fill="#CBD5E1" />
+                        <!-- Security Check Badge -->
+                        <path d="M215 35L242 47V72C242 90 230 105 215 112C200 105 188 90 188 72V47L215 35Z"
+                            fill="#1976D2" />
+                        <path d="M206 73L212 79L225 65" stroke="white" stroke-width="4" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <!-- Employee Avatars Silhouette -->
+                        <!-- Left Person -->
+                        <circle cx="95" cy="145" r="20" fill="#1E293B" />
+                        <path d="M55 210C55 185 72 172 95 172C118 172 135 185 135 210" fill="#1E4E8C" />
+                        <!-- Right Person -->
+                        <circle cx="225" cy="145" r="20" fill="#334155" />
+                        <path d="M185 210C185 185 202 172 225 172C248 172 265 185 265 210" fill="#2563EB" />
+                        <!-- Center Person -->
+                        <circle cx="160" cy="135" r="24" fill="#0F172A" />
+                        <path d="M112 210C112 180 132 165 160 165C188 165 208 180 208 210" fill="#1E3A8A" />
+                        <path d="M153 165L160 185L167 165H153Z" fill="#FFFFFF" />
+                    </svg>
+                </div>
+                <div class="col-lg-7">
+                    <h2 class="hero-title-sub">Welcome to</h2>
+                    <h1 class="hero-title-main">Employee Management System</h1>
+                    <p class="hero-subtitle">Manage your employees and leave requests easily.</p>
+                    <div class="hero-accent-line"></div>
+                </div>
+            </div>
+        </section>
+        <section class="row g-4 mt-1">
+            <div class="col-md-6">
+                <div class="portal-card">
+                    <div class="admin-header d-flex align-items-center gap-3">
+                        <div class="header-icon-box">
+                            <i class="bi bi-shield-fill-check"></i>
+                        </div>
+                        <div>
+                            <h4 class="mb-0 fw-bold">Admin Panel</h4>
+                            <small class="opacity-90">Manage Employees, Departments and More</small>
+                        </div>
+                    </div>
+
+                    <div class="portal-body">
+                        <ul class="feature-list">
+                            <li><i class="bi bi-check-circle-fill admin-check"></i> View All Employees</li>
+                            <li><i class="bi bi-check-circle-fill admin-check"></i> Manage Departments</li>
+                            <li><i class="bi bi-check-circle-fill admin-check"></i> Manage Designations</li>
+                            <li><i class="bi bi-check-circle-fill admin-check"></i> Handle Leave Requests</li>
+                            <li><i class="bi bi-check-circle-fill admin-check"></i> Application Settings</li>
+                        </ul>
+
+                        <i class="bi bi-people-fill card-watermark text-primary"></i>
+
+                        <div class="text-end mt-3">
+                            <a href="#admin" class="btn btn-admin">
+                                <i class="bi bi-grid-fill"></i> Go to Admin Panel <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="portal-card">
+                    <div class="employee-header d-flex align-items-center gap-3">
+                        <div class="header-icon-box">
+                            <i class="bi bi-person-fill"></i>
+                        </div>
+                        <div>
+                            <h4 class="mb-0 fw-bold">Employee Portal</h4>
+                            <small class="opacity-90">Login and Manage Your Leave</small>
+                        </div>
+                    </div>
+
+                    <div class="portal-body">
+                        <ul class="feature-list">
+                            <li><i class="bi bi-check-circle-fill emp-check"></i> Employee Login</li>
+                            <li><i class="bi bi-check-circle-fill emp-check"></i> Add Leave Request</li>
+                        </ul>
+
+                        <i class="bi bi-person-fill card-watermark text-success"></i>
+
+                        <div class="text-end mt-3">
+                            <a href="#employee" class="btn btn-employee">
+                                <i class="bi bi-box-arrow-in-right"></i> Go to Employee Portal <i
+                                    class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer>
+        <div class="container">
+            &copy; 2026 Employee Management System. All rights reserved.
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
