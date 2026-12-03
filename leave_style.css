@@ -11,7 +11,7 @@ body {
 }
 
 .card-header {
-    background: #034b09 ;
+    background: #087812 ;
     padding: 20px;
     border: none;
 }
@@ -40,7 +40,7 @@ body {
 
 .form-control:focus,
 .form-select:focus {
-    border-color: #034b09;
+    border-color: #087812;
     box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
 }
 
@@ -49,7 +49,7 @@ textarea.form-control {
 }
 
 .btn-primary {
-    background: #034b09;
+    background: #087812;
     border: none;
     padding: 12px;
     border-radius: 8px;
@@ -57,7 +57,7 @@ textarea.form-control {
     transition: 0.3s;
 }
 .btn-primary:hover {
-    background: #034b09;
+    background: #087812;
     transform: translateY(-2px);
 }
 
