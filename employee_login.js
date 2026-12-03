@@ -1,5 +1,5 @@
-const loginForm=document.getElementById("employeeLoginForm");
-loginForm.addEventListener("submit",async function name(event) {
+let loginForm=document.getElementById("employeeLoginForm");
+function btnclick(event) {
     event.preventDefault();
 
     let email=document.getElementById("email").value;
@@ -8,23 +8,27 @@ loginForm.addEventListener("submit",async function name(event) {
 
     errorMessage.textContent="";
 
+    console.log("Email:", email);
+    console.log("Password:", password);
+
     fetch("https://api.freeprojectapi.com/api/EmployeeLeave/Login",{
         method:"POST",
         headers:{
            "Content-Type": "application/json"
         },
         body:JSON.stringify({
-            email: email,
+            emailId: email,
             password:password
         })
     })
 
     .then(response => response.json())
     .then(data => {
+        console.log("API Response:", data);
         if(data.result === true){
-            window.location="employee_leave.html";
+            window.location.href="employee_leave.html";
         }else{
             errorMessage.textContent = data.message || "Login Failed";
         }
     })  
-})
+}
