@@ -148,16 +148,15 @@
                             <thead>
                                 <tr>
                                     <th>Employee ID</th>
-                                    <th>Employee</th>
+                                    <th>Employee Name</th>
+                                    <th>Department ID</th>
+                                    <th>Department Name</th>
+                                    <th>Contact Name</th>
                                     <th>Email</th>
-                                    <th>Department</th>
                                     <th>Designation</th>
-                                    <th>Status</th>
-                                    <th>Action</th>
                                 </tr>
                             </thead>
-                            <tbody>
-
+                            <tbody id="employeeTableBody">
                                 <tr>
                                     <td>EMP001</td>
                                     <td>
@@ -165,96 +164,11 @@
                                             <strong>Nimal Perera</strong>
                                         </div>
                                     </td>
-                                    <td>Nimal@gmail.com</td>
+                                    <td>1</td>
                                     <td>IT</td>
-                                    <td>Software Engineer</td>
-                                    <td>
-                                        <span class="status-badge active-status">Active</span>
-                                    </td>
-                                    <td>
-                                        <button class="action-btn edit-btn">
-                                            <i class="bi bi-pencil-square"></i>
-                                        </button>
-                                        <button class="action-btn delete-btn">
-                                            <i class="bi bi-trash"></i>
-                                        </button>
-                                    </td>
-                                </tr>
-
-
-                                <tr>
-                                    <td>EMP002</td>
-                                    <td>
-                                        <div class="employee-info">
-                                            <strong>Kamal Bandara</strong>
-                                        </div>
-                                    </td>
-                                    <td>Kamal@gmail.com</td>
-                                    <td>HR</td>
-                                    <td>HR Manager</td>
-                                    <td>
-                                        <span class="status-badge active-status">Active</span>
-                                    </td>
-                                    <td>
-                                        <button class="action-btn edit-btn">
-                                            <i class="bi bi-pencil-square"></i>
-                                        </button>
-
-                                        <button class="action-btn delete-btn">
-                                            <i class="bi bi-trash"></i>
-                                        </button>
-                                    </td>
-                                </tr>
-
-                                <tr>
-                                    <td>EMP003</td>
-                                    <td>
-                                        <div class="employee-info">
-                                            <strong>Saman Kumara</strong>
-                                        </div>
-                                    </td>
-                                    <td>Saman@gmail.com</td>
-                                    <td>Finance</td>
-                                    <td>Accountant</td>
-                                    <td>
-                                        <span class="status-badge inactive-status">
-                                            Inactive
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <button class="action-btn edit-btn">
-                                            <i class="bi bi-pencil-square"></i>
-                                        </button>
-                                        <button class="action-btn delete-btn">
-                                            <i class="bi bi-trash"></i>
-                                        </button>
-                                    </td>
-                                </tr>
-
-                                <tr>
-                                    <td>EMP004</td>
-                                    <td>
-                                        <div class="employee-info">
-                                            <strong>Supun Deshan</strong>
-                                        </div>
-                                    </td>
-                                    <td>supun@gmail.com</td>
-                                    <td>Marketing</td>
-                                    <td>Marketing Executive</td>
-                                    <td>
-                                        <span class="status-badge active-status">
-                                            Active
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <button class="action-btn edit-btn">
-                                            <i class="bi bi-pencil-square"></i>
-                                        </button>
-
-                                        <button class="action-btn delete-btn">
-                                            <i class="bi bi-trash"></i>
-                                        </button>
-                                    </td>
+                                    <td>123456789</td>
+                                    <td>name@gmail.com</td>
+                                    <td>Department Head</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -288,48 +202,36 @@
                     <form id="addEmployeeForm">
                         <div class="row g-3">
                             <div class="col-md-6">
-                                <label class="form-label">First Name</label>
-                                <input type="text" class="form-control"placeholder="Enter first name" required>
+                                <label class="form-label">EmployeeId</label>
+                                <input type="text" class="form-control"placeholder="Enter EmployeeId" required>
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label">Last Name</label>
-                                <input type="text" class="form-control"placeholder="Enter last name" required>
+                                <label class="form-label">EmployeeName</label>
+                                <input type="text" class="form-control"placeholder="Enter EmployeeName" required>
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label">Email Address</label>
-                                <input type="email" class="form-control" placeholder="Enter email" required>
+                                <label class="form-label">DepartmentId</label>
+                                <input type="text" class="form-control" placeholder="Enter DepartmentId" required>
                             </div>
 
                             <div class="col-md-6">
-                                <label class="form-label">Mobile Number</label>
+                                <label class="form-label">DepartmentName</label>
+                                <input type="text" class="form-control"placeholder="Enter Department Name">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Contact Number</label>
                                 <input type="tel" class="form-control"placeholder="Enter mobile number">
                             </div>
-
-                            <div class="col-md-6">
-                                <label class="form-label">Department</label>
-                                <select class="form-select" required>
-                                    <option value="">Select Department</option>
-                                    <option>IT</option>
-                                    <option>HR</option>
-                                    <option>Finance</option>
-                                    <option>Marketing</option>
-                                </select>
+                             <div class="col-md-6">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" placeholder="Enter Email" required>
                             </div>
                             <div class="col-md-6">
                                 <label class="form-label">Designation</label>
-                                <select class="form-select" required>
-                                    <option value="">Select Designation</option>
-                                    <option>Software Engineer</option>
-                                    <option>HR Manager</option>
-                                    <option>Accountant</option>
-                                    <option>Marketing Executive</option>
-                                </select>
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label">Password</label>
-                                <input type="password" class="form-control"placeholder="Enter password" required>
+                                 <input type="text" class="form-control"placeholder="Enter role" required>
                             </div>
                         </div>
                     </form>
@@ -349,6 +251,8 @@
         </div>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="ems.js"></script>
 </body>
-
 </html>
+
+lord
