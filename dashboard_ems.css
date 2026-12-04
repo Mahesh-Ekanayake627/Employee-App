@@ -17,10 +17,14 @@ body {
 
 .sidebar {
     width: 250px;
+    height: 100vh;
+    position: sticky;
+    top: 0;
     background: #1f2b54;
     color: white;
     display: flex;
     flex-direction: column;
+    overflow-y: auto;
     flex-shrink: 0;
 }
 .sidebar-brand {
@@ -32,6 +36,7 @@ body {
     font-size: 20px;
     font-weight: bold;
     border-bottom: 1px solid #41464b;
+
 }
 .sidebar-brand i {
     color: #3b82f6;
@@ -78,6 +83,9 @@ body {
     align-items: center; 
     justify-content: space-between;
     padding: 0 25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 .top-navbar h5 {
@@ -132,6 +140,21 @@ body {
 .page-heading p {
     color: #888;
     font-size: 14px;
+}
+.add-employee-btn,
+.save-employee-btn {
+    background: #2563EB;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+.add-employee-btn:hover,
+.save-employee-btn:hover {
+    background: #1D4ED8;
+    color: white;
 }
 .employee-stat-card {
     background: white;
@@ -320,4 +343,76 @@ body {
     color: white;
     border-color: #2563EB;
 }
+.modal-content {
+    border: none;
+    border-radius: 10px;
+}
 
+.modal-header {
+    padding: 20px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.modal-title {
+    font-weight: 700;
+}
+
+.modal-body {
+    padding: 25px;
+}
+
+.modal-body .form-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.modal-body .form-control,
+.modal-body .form-select {
+    padding: 10px 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.modal-body .form-control:focus,
+.modal-body .form-select:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .employee-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .employee-filters {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .search-box,
+    .department-filter {
+        width: 100%;
+    }
+
+    .table-top {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .employee-header h4 {
+        font-size: 18px;
+    }
+
+    .table-pagination {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

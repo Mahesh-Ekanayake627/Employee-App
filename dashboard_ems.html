@@ -19,11 +19,11 @@
                 <span>EMS Admin</span>
             </div>
             <nav class="sidebar-menu">
-                <a href="" class="menu-item active">
+                <a href="dashboard_admin.html" class="menu-item">
                     <i class="bi bi-speedometer2"></i>
                     <span>Dashboard</span>
                 </a>
-                <a href="" class="menu-item">
+                <a href="dashboard_ems.html" class="menu-item">
                     <i class="bi bi-people-fill"></i>
                     <span>Employees</span>
                 </a>
@@ -62,6 +62,7 @@
                     </div>
                     <span>Admin</span>
                 </div>
+                
             </header>
             <section class="dashboard-body">
                 <div class="page-heading">
@@ -69,8 +70,12 @@
                         <h4>Employee Managment</h4>
                         <p>manage your company employees</p>
                     </div>
+                    <button class="btn add-employee-btn" data-bs-toggle="modal" data-bs-target="#addEmployeeModal">
+                    <i class="bi bi-plus-lg me-2"></i>
+                        Add Employee
+                    </button>
                 </div>
-
+            
                 <div class="row g-3 mb-4">
 
                     <div class="col-xl-4 col-md-6">
@@ -119,10 +124,6 @@
                             <h5>All Employees</h5>
                             <p>View and manage employee details</p>
                         </div>
-                        <button class="btn export-btn">
-                            <i class="bi bi-download me-2"></i>
-                            Export
-                        </button>
                     </div>
 
                     <!-- Search Employee -->
@@ -272,7 +273,7 @@
             </section>
         </main>
     </div>
-    <div class="modal fade" id="addEmployeeModal" tabindex="-1">
+    <div class="modal fade" id="addEmployeeModal" tabindex="1">
         <div class="modal-dialog modal-lg modal-dialog-centered">
             <div class="modal-content">
                 <div class="modal-header">

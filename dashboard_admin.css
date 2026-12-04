@@ -17,10 +17,14 @@ body {
 
 .sidebar {
     width: 250px;
+    height: 100vh;
+    position: sticky;
+    top: 0;
     background: #1f2b54;
     color: white;
     display: flex;
     flex-direction: column;
+    overflow-y: auto;
     flex-shrink: 0;
 }
 .sidebar-brand {
@@ -78,6 +82,9 @@ body {
     align-items: center; 
     justify-content: space-between;
     padding: 0 25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 .top-navbar h5 {
