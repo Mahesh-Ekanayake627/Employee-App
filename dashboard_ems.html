@@ -10,8 +10,9 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="dashboard_ems.css">
 </head>
+
 <body>
-     <div class="admin-wrapper">
+    <div class="admin-wrapper">
         <aside class="sidebar">
             <div class="sidebar-brand">
                 <i class="bi bi-briefcase-fill"></i>
@@ -40,7 +41,7 @@
                 </a>
             </nav>
             <div class="sidebar-bottom">
-                <a href="#" class="menu-item">
+                <a href="" class="menu-item">
                     <i class="bi bi-box-arrow-right"></i>
                     <span>Logout</span>
                 </a>
@@ -65,19 +66,19 @@
             <section class="dashboard-body">
                 <div class="page-heading">
                     <div>
-                        <h4>Dashboard</h4>
-                        <p>Welcome to your admin dashboard</p>
+                        <h4>Employee Managment</h4>
+                        <p>manage your company employees</p>
                     </div>
                 </div>
 
-                <div class="row g-4 mb-4">
+                <div class="row g-3 mb-4">
 
-                    <div class="col-xl-3 col-md-6">
-                        <div class="stat-card">
+                    <div class="col-xl-4 col-md-6">
+                        <div class="employee-stat-card">
                             <div>
                                 <p>Total Employees</p>
                                 <h3>248</h3>
-                                <small>Employee records</small>
+
                             </div>
                             <div class="stat-icon blue">
                                 <i class="bi bi-people-fill"></i>
@@ -85,12 +86,12 @@
                         </div>
                     </div>
 
-                    <div class="col-xl-3 col-md-6">
-                        <div class="stat-card">
+                    <div class="col-xl-4 col-md-6">
+                        <div class="employee-stat-card">
                             <div>
-                                <p>Departments</p>
-                                <h3>12</h3>
-                                <small>Available departments</small>
+                                <p>Active Employees</p>
+                                <h3>210</h3>
+
                             </div>
                             <div class="stat-icon green">
                                 <i class="bi bi-building"></i>
@@ -98,12 +99,11 @@
                         </div>
                     </div>
 
-                    <div class="col-xl-3 col-md-6">
-                        <div class="stat-card">
+                    <div class="col-xl-4 col-md-6">
+                        <div class="employee-stat-card">
                             <div>
-                                <p>Designations</p>
+                                <p>New Employees</p>
                                 <h3>18</h3>
-                                <small>Available positions</small>
                             </div>
 
                             <div class="stat-icon orange">
@@ -111,24 +111,243 @@
                             </div>
                         </div>
                     </div>
+                </div>
+                  <!-- Employee Table Card -->
+                <div class="employee-table-card">
+                    <div class="table-top">
+                        <div>
+                            <h5>All Employees</h5>
+                            <p>View and manage employee details</p>
+                        </div>
+                        <button class="btn export-btn">
+                            <i class="bi bi-download me-2"></i>
+                            Export
+                        </button>
+                    </div>
 
-                    <div class="col-xl-3 col-md-6">
-                        <div class="stat-card">
-                            <div>
-                                <p>Pending Leaves</p>
-                                <h3>15</h3>
-                                <small>Waiting for approval</small>
-                            </div>
+                    <!-- Search Employee -->
+                     <div class="employee-filters">
+                        <div class="search-box">
+                            <i class="bi bi-search"></i>
+                            <input type="text"
+                                class="form-control"
+                                placeholder="Search employee...">
+                        </div>
+                        <select class="form-select department-filter">
+                            <option value="">All Departments</option>
+                            <option>IT</option>
+                            <option>HR</option>
+                            <option>Finance</option>
+                            <option>Marketing</option>
+                        </select>
+                    </div>
+                    <!-- Employee Table -->
+                    <div class="table-responsive">
+                        <table class="table employee-table align-middle">
+                            <thead>
+                                <tr>
+                                    <th>Employee ID</th>
+                                    <th>Employee</th>
+                                    <th>Email</th>
+                                    <th>Department</th>
+                                    <th>Designation</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
 
-                            <div class="stat-icon red">
-                                <i class="bi bi-calendar-x"></i>
-                            </div>
+                                <tr>
+                                    <td>EMP001</td>
+                                    <td>
+                                        <div class="employee-info">
+                                            <strong>Nimal Perera</strong>
+                                        </div>
+                                    </td>
+                                    <td>Nimal@gmail.com</td>
+                                    <td>IT</td>
+                                    <td>Software Engineer</td>
+                                    <td>
+                                        <span class="status-badge active-status">Active</span>
+                                    </td>
+                                    <td>
+                                        <button class="action-btn edit-btn">
+                                            <i class="bi bi-pencil-square"></i>
+                                        </button>
+                                        <button class="action-btn delete-btn">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+
+                                <tr>
+                                    <td>EMP002</td>
+                                    <td>
+                                        <div class="employee-info">
+                                            <strong>Kamal Bandara</strong>
+                                        </div>
+                                    </td>
+                                    <td>Kamal@gmail.com</td>
+                                    <td>HR</td>
+                                    <td>HR Manager</td>
+                                    <td>
+                                        <span class="status-badge active-status">Active</span>
+                                    </td>
+                                    <td>
+                                        <button class="action-btn edit-btn">
+                                            <i class="bi bi-pencil-square"></i>
+                                        </button>
+
+                                        <button class="action-btn delete-btn">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>EMP003</td>
+                                    <td>
+                                        <div class="employee-info">
+                                            <strong>Saman Kumara</strong>
+                                        </div>
+                                    </td>
+                                    <td>Saman@gmail.com</td>
+                                    <td>Finance</td>
+                                    <td>Accountant</td>
+                                    <td>
+                                        <span class="status-badge inactive-status">
+                                            Inactive
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <button class="action-btn edit-btn">
+                                            <i class="bi bi-pencil-square"></i>
+                                        </button>
+                                        <button class="action-btn delete-btn">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>EMP004</td>
+                                    <td>
+                                        <div class="employee-info">
+                                            <strong>Supun Deshan</strong>
+                                        </div>
+                                    </td>
+                                    <td>supun@gmail.com</td>
+                                    <td>Marketing</td>
+                                    <td>Marketing Executive</td>
+                                    <td>
+                                        <span class="status-badge active-status">
+                                            Active
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <button class="action-btn edit-btn">
+                                            <i class="bi bi-pencil-square"></i>
+                                        </button>
+
+                                        <button class="action-btn delete-btn">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="table-pagination">
+                        <span>Showing 1 to 4 of 248 employees</span>
+                        <div>
+                            <button class="pagination-btn">Previous</button>
+                            <button class="pagination-btn current-page">1</button>
+                            <button class="pagination-btn">2</button>
+                            <button class="pagination-btn">3</button>
+                            <button class="pagination-btn">Next</button>
                         </div>
                     </div>
                 </div>
             </section>
         </main>
-     </div> 
+    </div>
+    <div class="modal fade" id="addEmployeeModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h5 class="modal-title">Add New Employee</h5>
+                        <small class="text-muted">Enter employee information</small>
+                    </div>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="addEmployeeForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">First Name</label>
+                                <input type="text" class="form-control"placeholder="Enter first name" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Last Name</label>
+                                <input type="text" class="form-control"placeholder="Enter last name" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control" placeholder="Enter email" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Mobile Number</label>
+                                <input type="tel" class="form-control"placeholder="Enter mobile number">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Department</label>
+                                <select class="form-select" required>
+                                    <option value="">Select Department</option>
+                                    <option>IT</option>
+                                    <option>HR</option>
+                                    <option>Finance</option>
+                                    <option>Marketing</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Designation</label>
+                                <select class="form-select" required>
+                                    <option value="">Select Designation</option>
+                                    <option>Software Engineer</option>
+                                    <option>HR Manager</option>
+                                    <option>Accountant</option>
+                                    <option>Marketing Executive</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Password</label>
+                                <input type="password" class="form-control"placeholder="Enter password" required>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-light"
+                        data-bs-dismiss="modal">
+                        Cancel
+                    </button>
+                    <button type="submit" form="addEmployeeForm"
+                        class="btn save-employee-btn">
+                        <i class="bi bi-check-lg me-1"></i>
+                        Save Employee
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
