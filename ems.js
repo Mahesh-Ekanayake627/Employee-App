@@ -31,7 +31,7 @@ function displayEmployees() {
                 <td>${employee.emailId}</td>
                 <td>${employee.role}</td>
                 <td>
-                    <button class="action-btn edit-btn">
+                    <button class="action-btn edit-btn" data-bs-target="#updateEmployeeModal" data-bs-toggle="modal">
                         <i class="bi bi-pencil-square"></i>
                     </button>
 
@@ -41,6 +41,7 @@ function displayEmployees() {
                 </td>
             </tr>
         `;
+        document.getElementById("totelmployees").innerText = Employeearray.length;
     });
 }
 
@@ -111,6 +112,7 @@ function addemployee(event) {
             }
         })
 }
+
 loadEmployees();
 
 loadDepartments();

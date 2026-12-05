@@ -80,10 +80,10 @@
                 <div class="row g-3 mb-4">
 
                     <div class="col-xl-4 col-md-6">
-                        <div class="employee-stat-card">
+                        <div class="employee-stat-card" >
                             <div>
                                 <p>Total Employees</p>
-                                <h3>248</h3>
+                                <h3 id="totelmployees"></h3>
 
                             </div>
                             <div class="stat-icon blue">
@@ -272,6 +272,92 @@
             </div>
         </div>
     </div>
+
+<!-- Update Employee-->
+<div class="modal fade" id="updateEmployeeModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Update Employee</h5>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <form id="updateEmployeeForm"
+                    onsubmit="updateEmployee(event)">
+                    <input type="hidden" id="updateEmployeeId">
+                    <div class="mb-3">
+                        <label class="form-label">Employee Name</label>
+
+                        <input type="text" class="form-control" id="updateEmployeeName" required>
+                    </div>
+       
+                    <div class="mb-3">
+                        <label class="form-label">Department</label>
+
+                        <select class="form-select"id="updateDepartment" required>
+                            <option value="">Select Department</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Contact Number</label>
+
+                        <input type="text" class="form-control"id="updateContactNumber" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email"class="form-control"id="updateEmail"required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Gender</label>
+
+                        <select class="form-select"id="updateGender" required
+                            <option value="">Select Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Role</label>
+
+                        <select class="form-select"id="updateRole" required>
+
+                            <option value="">Select Role</option>
+                            <option value="Department Head">Department Head</option>
+                            <option value="Employee">Employee</option>
+                            <option value="HR">HR</option>
+                            <option value="Manager">Manager</option>
+                            <option value="Admin Department Head">Admin Department Head</option>
+
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-control"id="updatePassword" placeholder="Enter password" required>
+                    </div>
+
+                    <div class="d-flex justify-content-end gap-2">
+                        <button type="button"class="btn btn-secondary"data-bs-dismiss="modal">
+                            Cancel
+                        </button>
+                        <button type="submit"class="btn btn-primary">
+                            <i class="bi bi-check-circle"></i>
+                            Update Employee
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="sweetalert2.all.min.js"></script>
     <script src="ems.js"></script>
