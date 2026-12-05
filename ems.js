@@ -114,5 +114,4 @@ function addemployee(event) {
 }
 
 loadEmployees();
-
 loadDepartments();
