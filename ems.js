@@ -83,7 +83,7 @@ function addemployee(event) {
         role: document.getElementById("role").value
 
     };
-    // console.log("Gender:", employee.gender);
+    console.log("Gender:", employee.gender);
     // console.log("Role:", employee.role);
     // console.log("Employee Request Body:", employee);
 
