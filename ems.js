@@ -3,7 +3,7 @@ function loadEmployees() {
     fetch("https://api.freeprojectapi.com/api/EmployeeLeave/GetEmployees")
         .then(response => response.json())
         .then(data => {
-            console.log("Employee API:", data);
+            // console.log("Employee API:", data);
             if (data.result === true) {
                 Employeearray = data.data;
                 displayEmployees();
@@ -49,7 +49,7 @@ function loadDepartments() {
     fetch("https://api.freeprojectapi.com/api/EmployeeLeave/GetDepartments")
         .then(response => response.json())
         .then(data => {
-            console.log("Department API:", data);
+            // console.log("Department API:", data);
 
             if (data.result === true) {
                 let departments = data.data;
@@ -65,13 +65,15 @@ function loadDepartments() {
                     `;
                 });
             }
+
+            
         })
 }
 
 function addemployee(event) {
     event.preventDefault();
     let employee = {
-        employeeId: 0,
+        employeeId:0,
         employeeName: document.getElementById("employeeName").value,
         contactNo: document.getElementById("contactNumber").value,
         emailId: document.getElementById("email").value,
@@ -112,6 +114,5 @@ function addemployee(event) {
             }
         })
 }
-
 loadEmployees();
 loadDepartments();
