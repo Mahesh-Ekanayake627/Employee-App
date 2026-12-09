@@ -96,11 +96,11 @@ function addemployee(event) {
     })
         .then(response => response.json())
         .then(data => {
-            // Swal.fire({
-            //     title: "Good job!",
-            //     text: "You clicked the button!",
-            //     icon: "success"
-            // });
+            Swal.fire({
+                 title: "Good job!",
+                 text: "You clicked the button!",
+                 icon: "success"
+             });
             console.log("Create Employee Response:", data);
             if (data.result === true) {
                 document.getElementById("addEmployeeForm").reset();
