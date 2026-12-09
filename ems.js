@@ -84,7 +84,7 @@ function addemployee(event) {
 
     };
     console.log("Gender:", employee.gender);
-    // console.log("Role:", employee.role);
+    console.log("Role:", employee.role);
     // console.log("Employee Request Body:", employee);
 
     fetch("https://api.freeprojectapi.com/api/EmployeeLeave/CreateEmployee", {
