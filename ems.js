@@ -3,7 +3,7 @@ function loadEmployees() {
     fetch("https://api.freeprojectapi.com/api/EmployeeLeave/GetEmployees")
         .then(response => response.json())
         .then(data => {
-            // console.log("Employee API:", data);
+             console.log("Employee API:", data);
             if (data.result === true) {
                 Employeearray = data.data;
                 displayEmployees();
